@@ -1,16 +1,30 @@
-## Hi there 👋
+Hi, I'm Shubhangi! 👋
 
-<!--
-**Shubhangipanda/shubhangipanda** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Machine Learning • Big Data • Scala • ETL**
 
-Here are some ideas to get you started:
+I build reliable data/ML pipelines end to end — from ingestion and transformation to training, serving, and monitoring.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Current focus: Spark (Scala/Python), Airflow, Kafka, MLflow, feature stores
+- 🌱  Learning: scalable model serving, data contracts, lakehouse patterns
+- 🤝 Open-source: contributing docs, tests, and small features to data + ML tools
+
+## Tech I use
+- Languages: **Python**, **Scala**, SQL
+- Data/Compute: **Apache Spark**, **Kafka**, **Airflow**, **Delta Lake**, **Hadoop**
+- ML: **scikit-learn**, **PyTorch**, **MLflow**
+- Infra: **Docker**, **GitHub Actions**, **AWS/GCP**
+
+## Featured projects
+- **ml-pipelines** — end-to-end ML (feature eng → training → FastAPI/Streamlit serving)  
+- **spark-etl-scala** — batch ETL in Spark (Scala) with unit tests and data quality checks  
+- **airflow-pipeline** — orchestrated daily ETL with backfills + data contracts  
+- **kafka-streaming-analytics** — real-time pipeline (Kafka → Spark Structured Streaming → sink)
+
+> I’m actively contributing to public repos in ML / Big Data. See **Contributions** below.
+
+## How I work
+- Conventional commits (`feat:`, `fix:`, `docs:`), small PRs, CI, and tests
+- Reproducible environments (`requirements.txt` / `pyproject.toml`, `build.sbt`)
+- Clear READMEs with quickstarts
+
+📫 Reach me: https://www.linkedin.com/in/shubhangipanda/
