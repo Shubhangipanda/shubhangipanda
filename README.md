@@ -1,4 +1,13 @@
-Hi, I'm Shubhangi! 👋
+
+<h1 align="center">
+  >Hello World! I'm Shubhangi. Nice to meet you!
+</h1>
+
+###
+
+<h3 align="center">6 hours of debugging can save you 5 minutes of reading documentation :)</h3>
+
+###
 
 **Machine Learning • Big Data • Scala • ETL**
 
